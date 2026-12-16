@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230254-5125-MidpointFreeSetsOnTheLineDetermineSuperlinearDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "27f2ba656d516395cb48863885fba9ee9940c04a4f695802e8c1385b44a6f9dc",
+      "source": {
+        "revision": "2f817b50541b5a61f841dae0399f648f7ec92ac0",
+        "path": "README.md",
+        "sha256": "b1c8c797981fc3dad4122ffeef983f25b338b146ac1d5997e5997ead384c63fb",
+        "authors": [
+          "Paul Erdős",
+          "R. O. Davies"
+        ],
+        "locator": "Printed page 136, Section 14, item 5, equation (14.8) and the sentence immediately below it that singles out dimension one.",
+        "prior_credit": "Paul Erdős and R. O. Davies posed the question, and Erdős singled out dimension one. Dumitrescu’s later lower bound for midpoint-free sets yields the affirmative answer, as recorded in the zbMATH Open review and the notes to Erdős Problem 657."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D(A)$ be the number of distinct distances determined by the whole set.\n$$D(A)=\\bigl|\\{|x-y|:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\nEach distance value is counted once, and both endpoints range over the whole set.\n\nIs there a function $f:\\mathbb{N}\\to\\mathbb{R}$ with $f(n)\\to+\\infty$ as $n\\to\\infty$ such that every point set satisfying the assumptions has $D(A)\\ge n f(n)$?",
+          "title": "The Erdős–Davies superlinear distinct-distance question for midpoint-free sets on the real line",
+          "value": "The target fixes the statement answered by the real-line lower bound. The midpoint condition singles out sets without three-term arithmetic progressions, and the count records the different positive separations."
+        },
+        "zh": {
+          "statement": "记 $D(A)$ 为整个点集确定的不同距离数。\n$$D(A)=\\bigl|\\{|x-y|:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\n两个端点都遍历整个点集，每种距离值只计一次。\n\n是否存在函数 $f:\\mathbb{N}\\to\\mathbb{R}$，使得 $n\\to\\infty$ 时 $f(n)\\to+\\infty$，且每个满足假设的点集都满足 $D(A)\\ge n f(n)$？",
+          "title": "Erdős 与 Davies 关于实直线上无中点三点组的点集确定超线性多种距离的问题",
+          "value": "命题固定实直线下界所回答的问题。中点条件排除了三项等差数列，计数对象是各不相同的正距离。"
+        }
+      }
+    }
+  }
 }
